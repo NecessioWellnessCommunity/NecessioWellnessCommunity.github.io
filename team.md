@@ -1,12 +1,8 @@
 ---
-title: Team
+title: The people behind Necessio
 layout: teams
-description: Team
+description: Meet the Necessio Wellness Community team.
 permalink: "/team/"
-intro_image_absolute: true
-intro_image_hide_on_mobile: false
+lead: "Different skills and experiences, one shared commitment to mental health."
+tint: "mist"
 ---
-
-# Meet The Team
-
-At Necessio Wellness Community, our strength lies in our dedicated and diverse team. Each member brings unique skills, experiences, and perspectives, united by a shared passion for mental health advocacy and support.

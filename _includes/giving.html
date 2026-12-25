@@ -1,0 +1,8 @@
+{% assign g = site.data.giving %}
+{% if g.mpesa_paybill != '' or g.mpesa_till != '' or g.bank_account_number != '' %}
+<dl class="facts">
+  {% if g.mpesa_paybill != '' %}<div><dt>M-Pesa Paybill</dt><dd>{{ g.mpesa_paybill }}{% if g.mpesa_account != '' %}, account {{ g.mpesa_account }}{% endif %}</dd></div>{% endif %}
+  {% if g.mpesa_till != '' %}<div><dt>M-Pesa Till</dt><dd>{{ g.mpesa_till }}</dd></div>{% endif %}
+  {% if g.bank_account_number != '' %}<div><dt>{{ g.bank_name }}</dt><dd>{{ g.bank_account_name }}, {{ g.bank_account_number }}</dd></div>{% endif %}
+</dl>
+{% endif %}

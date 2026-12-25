@@ -1,0 +1,15 @@
+---
+layout: default
+---
+{% include page-head.html %}
+<div class="wrap section">
+  <ul class="crisis">
+    {% for line in site.data.crisis %}
+    <li>
+      <div><h2>{{ line.name }}</h2><p>{{ line.detail }}</p></div>
+      <a class="button" href="tel:{{ line.tel }}">Call {{ line.display }}</a>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="note">Necessio does not run these services. If a line doesn't answer, try another one. <a href="https://findahelpline.com/countries/ke">Find a Helpline</a> lists more options in Kenya.</p>
+</div>

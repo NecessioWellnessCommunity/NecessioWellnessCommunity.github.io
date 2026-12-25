@@ -1,3 +1,5 @@
 email: 'necessiowellnesscommunity@gmail.com'
 phone: '+254724377580'
-contact_button_link: 'contact'
+# Paste a form URL here (for example from Formspree's free plan) to switch on
+# the contact form. While this is empty, the page shows email and phone only.
+form_endpoint: ''

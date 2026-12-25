@@ -1,4 +1,5 @@
-baseurl: '/'
+baseurl: ''
+url: 'https://necessiowellnesscommunity.github.io'
 permalink: pretty
 title: 'Necessio Wellness Community'
 
@@ -49,6 +50,8 @@ plugins:
   - jekyll-environment-variables
 
 exclude:
+  - Dockerfile
+  - docker-compose.yml
   - Gemfile
   - Gemfile.lock
   - node_modules

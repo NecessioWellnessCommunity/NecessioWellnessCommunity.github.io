@@ -1,0 +1,22 @@
+# CALL EVERY NUMBER BEFORE LAUNCH, then re-check every few months.
+# Sources looked at in December 2026:
+#   999/112/911  National Police Service customer charter (nationalpolice.go.ke)
+#   1199         Kenya Red Cross publication and LifeLine International listing
+#   Befrienders  findahelpline.com/countries/ke (own website was offline)
+#   116          findahelpline.com/countries/ke
+- name: "Emergency services"
+  detail: "If someone is in immediate danger. You can also call 112 or 911."
+  display: "999"
+  tel: "999"
+- name: "Kenya Red Cross"
+  detail: "Toll-free line offering psychosocial support."
+  display: "1199"
+  tel: "1199"
+- name: "Befrienders Kenya"
+  detail: "Emotional support by phone, SMS or WhatsApp. Listed hours: Monday to Friday, 9am to 5pm."
+  display: "+254 722 178 177"
+  tel: "+254722178177"
+- name: "National Child Helpline"
+  detail: "For children and young people. Listed as free, day and night."
+  display: "116"
+  tel: "116"

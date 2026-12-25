@@ -1,17 +1,35 @@
 ---
-title: Contact
 layout: default
-bodyClass: "page-contact"
 ---
-
-<div class="container pb-6 pt-6 pt-md-10 pb-md-10">
-    <div class="row justify-content-start">
-        <div class="col-12 col-md-8">
-            <div class="service service-single">
-                <h1 class="title">{{page.title}}</h1>
-                {% include call.html show_button=false %}
-                <div class="content mt-4">{{content}}</div>
-            </div>
-        </div>
-    </div>
+{% include page-head.html %}
+{% assign endpoint = site.data.contact.form_endpoint | default: '' %}
+<div class="wrap section split contact">
+  <form {% if endpoint != '' %}action="{{ endpoint }}" method="POST"{% else %}action="mailto:{{ site.data.contact.email }}" method="GET" data-mailto{% endif %}>
+    <label for="name">Your name</label>
+    <input id="name" name="name" autocomplete="name" required>
+    {% if endpoint != '' %}
+    <label for="email">Your email</label>
+    <input id="email" name="email" type="email" autocomplete="email" required>
+    {% endif %}
+    <label for="subject">I'm interested in</label>
+    <select id="subject" name="subject">
+      <option>Making a donation</option>
+      <option>Volunteering</option>
+      <option>A partnership</option>
+      <option>Learning more</option>
+      <option>Something else</option>
+    </select>
+    <label for="message">Message</label>
+    <textarea id="message" name="body" rows="6" required></textarea>
+    {% if endpoint != '' %}<input class="trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">{% endif %}
+    <button class="button" type="submit">{% if endpoint != '' %}Send message{% else %}Write in your email app{% endif %}</button>
+  </form>
+  <div>
+    <dl class="facts">
+      <div><dt>Email</dt><dd><a href="mailto:{{ site.data.contact.email }}">{{ site.data.contact.email }}</a></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:{{ site.data.contact.phone }}">{{ site.data.contact.phone }}</a></dd></div>
+      {% for item in site.data.social %}<div><dt>{{ item.name }}</dt><dd><a href="{{ item.link }}">{{ item.handle }}</a></dd></div>{% endfor %}
+    </dl>
+    <p class="note">We are not a crisis service. If you need support right now, <a href="{{ '/help/' | relative_url }}">see who you can call</a>.</p>
+  </div>
 </div>

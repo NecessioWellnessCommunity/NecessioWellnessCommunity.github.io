@@ -1,0 +1,8 @@
+# Payment details appear on the site only once a value is filled in.
+# Confirm every number with the Necessio team before publishing.
+mpesa_paybill: ''
+mpesa_account: ''
+mpesa_till: ''
+bank_name: ''
+bank_account_name: ''
+bank_account_number: ''
