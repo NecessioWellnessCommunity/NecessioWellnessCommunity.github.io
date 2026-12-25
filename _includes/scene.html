@@ -1,0 +1,9 @@
+<div class="scene" aria-hidden="true">
+  {%- for entry in include.people -%}
+    {%- assign parts = entry | split: ':' -%}
+    {%- assign who = parts[0] -%}{%- assign flip = false -%}{%- assign small = false -%}
+    {%- if parts contains 'flip' -%}{%- assign flip = true -%}{%- endif -%}
+    {%- if parts contains 'small' -%}{%- assign small = true -%}{%- endif -%}
+    {% include person.html name=who flip=flip small=small %}
+  {%- endfor -%}
+</div>

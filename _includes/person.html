@@ -1,0 +1,2 @@
+{%- assign size = site.data.people[include.name] -%}
+<img class="person{% if include.flip %} flip{% endif %}{% if include.small %} small{% endif %}" src="{{ '/images/people/' | append: include.name | append: '.svg' | relative_url }}" alt="" width="{{ size.w }}" height="{{ size.h }}" style="--w:{{ size.w }}"{% if include.lazy %} loading="lazy"{% endif %}>

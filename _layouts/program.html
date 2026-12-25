@@ -1,15 +1,12 @@
 ---
 layout: default
-bodyClass: "page-service"
 ---
-
-<div class="container pb-6 pt-6 pt-md-10 pb-md-10">
-  <div class="row justify-content-start">
-    <div class="col-12 col-md-8">
-      <div class="service service-single">
-        <h1 class="title">{{page.title}}</h1>
-        <div class="content">{{content}}</div>
-      </div>
-    </div>
-  </div>
+{% include page-head.html %}
+<div class="wrap section split">
+  <div class="prose">{{ content }}</div>
+  <aside>
+    {% include program-facts.html program=page %}
+    <a class="button" href="mailto:{{ site.data.contact.email }}?subject={{ page.title | url_encode | replace: '+', '%20' }}">{{ page.cta }}</a>
+    <p><a class="text-link" href="{{ '/programs/' | relative_url }}">All programs</a></p>
+  </aside>
 </div>

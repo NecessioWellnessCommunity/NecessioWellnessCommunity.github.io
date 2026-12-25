@@ -1,0 +1,15 @@
+- name: "Educate"
+  title: "Changing the conversation around mental health"
+  text: "We educate society about mental health and the rights of people living with mental illness, through awareness campaigns, events and community sessions that build understanding and empathy."
+  tint: "sun"
+  people: ["presenter", "child_b:small:flip", "child_d:small:flip"]
+- name: "Advocate"
+  title: "Standing up for dignity and human rights"
+  text: "Mental health is a human right. We speak up for people whose voices are rarely heard, in hospitals, in homes and in the wider community, and for everyone's right to be free from inhumane treatment."
+  tint: "sky"
+  people: ["polka", "crossed", "resting"]
+- name: "Support"
+  title: "Helping people through practical compassion"
+  text: "We donate essential items, offer emotional support, and create opportunities for social connection and dignity for people facing hardship and mental health challenges."
+  tint: "pink"
+  people: ["friend", "package", "patient:flip"]

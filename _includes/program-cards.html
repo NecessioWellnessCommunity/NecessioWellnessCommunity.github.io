@@ -1,0 +1,12 @@
+<ul class="program-cards">
+  {% for program in include.programs %}
+  <li class="tint-{{ program.tint }}">
+    <div class="card-copy">
+      <{{ include.heading }}><a href="{{ program.url | relative_url }}">{{ program.title }}</a></{{ include.heading }}>
+      <p>{{ program.summary }}</p>
+      <p class="when">{{ program.when }}</p>
+    </div>
+    {% include scene.html people=program.people %}
+  </li>
+  {% endfor %}
+</ul>

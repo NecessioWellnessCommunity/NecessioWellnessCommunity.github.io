@@ -1,12 +1,4 @@
 [
-  {
-    "name": "Email",
-    "link": "mailto:necessiowellnesscommunity@gmail.com",
-    "image": "images/social/email.svg"
-  },
-  {
-    "name": "Instagram",
-    "link": "https://instagram.com/necessio_wellness_community",
-    "image": "images/social/instagram.svg"
-  }
+  { "name": "Instagram", "handle": "@necessio_wellness_community", "link": "https://www.instagram.com/necessio_wellness_community/" },
+  { "name": "Threads", "handle": "@necessio_wellness_community", "link": "https://www.threads.com/@necessio_wellness_community" }
 ]

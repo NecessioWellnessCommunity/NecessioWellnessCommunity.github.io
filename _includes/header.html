@@ -1,12 +1,20 @@
-<div class='header'>
-  <div class="container">
-    <div class="logo">
-      <a href="{{ site.baseurl }}"><img width="{{ site.logo.desktop_width }}" height="{{ site.logo.desktop_height }}" alt="{{ site.title }}" src="{{ site.logo.desktop | relative_url }}" /></a>
-    </div>
-    <div class="logo-mobile">
-      <a href="{{ site.baseurl }}"><img width="{{ site.logo.mobile_width }}" height="{{ site.logo.mobile_height }}" alt="{{ site.title }}" src="{{ site.logo.mobile | relative_url }}" /></a>
-    </div>
-    {% include main-menu.html %}
-    {% include hamburger.html %}
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/images/logo/logo-mark.png' | relative_url }}" alt="" width="56" height="56">
+      <span>Necessio <small>Wellness Community</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        {% assign mainmenu = site.data.menus.main | sort: 'weight' %}
+        {% for item in mainmenu %}
+        <li><a href="{{ item.url | relative_url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.name }}</a></li>
+        {% endfor %}
+        <li><a class="help-link" href="{{ '/help/' | relative_url }}"{% if page.url == '/help/' %} aria-current="page"{% endif %}>Need help now?</a></li>
+        <li><button class="theme-toggle" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg><span class="theme-label">Switch to night theme</span></button></li>
+      </ul>
+      <div class="nav-people">{% assign nav_people = "polka,wheelchair" | split: "," %}{% include scene.html people=nav_people %}</div>
+    </nav>
   </div>
-</div>
+</header>

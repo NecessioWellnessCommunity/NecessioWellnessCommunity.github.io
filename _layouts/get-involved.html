@@ -1,0 +1,17 @@
+---
+layout: default
+---
+{% include page-head.html %}
+<div class="wrap section rows">
+  {% for way in site.data.ways %}
+  <article id="{{ way.id }}">
+    <h2>{{ way.name }}</h2>
+    <div>
+      <p class="lead">{{ way.text }}</p>
+      {% if way.id == 'donate' %}{% include giving.html %}{% endif %}
+      {% if way.link %}<p><a class="button" href="{{ way.link }}">{{ way.action }}</a></p>
+      {% else %}<p><a class="button" href="mailto:{{ site.data.contact.email }}?subject={{ way.subject | url_encode | replace: '+', '%20' }}">{{ way.action }}</a></p>{% endif %}
+    </div>
+  </article>
+  {% endfor %}
+</div>

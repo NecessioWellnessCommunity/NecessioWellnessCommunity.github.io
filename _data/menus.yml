@@ -1,24 +1,16 @@
 main:
   - name: "About"
     url: "/about/"
+    weight: 1
   - name: "Programs"
     url: "/programs/"
     weight: 2
   - name: "Team"
     url: "/team/"
     weight: 3
+  - name: "Get involved"
+    url: "/get-involved/"
     weight: 4
-  # - name: "Get Involved"
-  #   url: "/support/"
-  #   weight: 6
   - name: "Contact"
     url: "/contact/"
     weight: 5
-
-footer:
-  - name: "Home"
-    url: "/"
-    weight: 1
-  - name: "Contact"
-    url: "/contact/"
-    weight: 2

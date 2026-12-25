@@ -1,0 +1,12 @@
+<ul class="team-grid">
+  {% assign members = site.team | sort: 'weight' %}
+  {% for member in members %}
+  <li>
+    <a href="{{ member.url | relative_url }}">
+      <img src="{{ member.image | relative_url }}" alt="" width="400" height="480" loading="lazy">
+      <span class="name">{{ member.title | strip }}</span>
+      <span class="role">{{ member.jobtitle }}</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
